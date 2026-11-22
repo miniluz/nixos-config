@@ -16,6 +16,8 @@ in
 
       # itch
 
+      amethyst-mod-manager
+
       winetricks
       mangohud
     ];

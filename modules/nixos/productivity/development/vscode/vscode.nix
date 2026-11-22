@@ -72,14 +72,13 @@ in
     };
 
     hj.xdg.config.files = {
-      "VSCodium/User/settings.json".source = lib.mkIf (cfg.vscode.settings != { }) (
+      "VSCode/User/settings.json".source = lib.mkIf (cfg.vscode.settings != { }) (
         json.generate "settings.json" cfg.vscode.settings
       );
     };
 
     users.users.miniluz.packages = [
       (pkgs.vscode-with-extensions.override {
-        vscode = pkgs.vscodium-fhs;
         vscodeExtensions = config.miniluz.development.vscode.extensions;
       })
     ]
