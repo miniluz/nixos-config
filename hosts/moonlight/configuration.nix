@@ -28,6 +28,7 @@
 
   miniluz.gaming.enable = true;
   miniluz.gaming.emulation = true;
+  miniluz.gaming.minecraft = true;
 
   miniluz.selfhosting = {
     enable = true;

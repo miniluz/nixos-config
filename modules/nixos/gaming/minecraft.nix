@@ -19,16 +19,16 @@ in
 
     users.users.miniluz.packages = with pkgs; [
       (prismlauncher.override {
-        additionalLibs = with pkgs; [
-          libglvnd
-        ];
+        # additionalLibs = with pkgs; [
+        #   libglvnd
+        # ];
 
-        jdks = with pkgs; [
-          graalvmPackages.graalvm-ce
-          zulu8
-          zulu17
-          zulu
-        ];
+        # jdks = with pkgs; [
+        #   graalvmPackages.graalvm-ce
+        #   zulu8
+        #   zulu17
+        #   zulu
+        # ];
 
       })
       miniluz-pkgs.playit-agent
