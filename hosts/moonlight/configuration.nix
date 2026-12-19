@@ -38,13 +38,7 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
-  # Sadly the rtl8821ce module has been removed. Hopefully kernel has better support.
-  #
-  # boot.extraModprobeConfig = ''
-  #   blacklist rtw88_8821ce
-  # '';
-  #
-  # boot.extraModulePackages = [ config.boot.kernelPackages.rtl8821ce ];
+  hardware.usb-modeswitch.enable = true;
 
   environment.pathsToLink = [ "/share/zsh" ];
 
